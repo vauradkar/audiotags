@@ -115,7 +115,7 @@ impl AudioTagEdit for ClearTag {
     make_get_set_remove!(year, Self, i32);
     make_get_set_remove!(album_title, Self, &str);
     make_get_set_remove!(album_artist, Self, &str);
-    make_get_set_remove!(album_cover, Self, Picture);
+    make_get_set_remove!(album_cover, Self, Picture<'_>);
     make_get_set_remove!(composer, Self, &str);
     make_get_set_remove!(track_number, Self, u16);
     make_get_set_remove!(total_tracks, Self, u16);
@@ -124,7 +124,7 @@ impl AudioTagEdit for ClearTag {
     make_get_set_remove!(genre, Self, &str);
     make_get_set_remove!(comment, Self, &str);
     make_get_set_remove!(lyricist, Self, &str);
-    make_get_set_remove!(album, Self, Album);
+    make_get_set_remove!(album, Self, Album<'_>);
     make_op!(duration, &Self, Option<f64>);
     make_op!(artists, &Self, Option<Vec<&str>>);
     make_op!(album_artists, &Self, Option<Vec<&str>>);
