@@ -11,7 +11,7 @@ keywords = ["id3", "tag", "tags", "audio", "audiotags"]
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-id3 = { version = "1.16.4" }
+id3 = { version = "1.17" }
 mp4ameta = { git = "https://github.com/vauradkar/mp4ameta.git" }
 metaflac = { version = "0.2.8" }
 thiserror = "1.0.50"
